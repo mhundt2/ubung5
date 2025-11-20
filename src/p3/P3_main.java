@@ -25,7 +25,7 @@ public class P3_main {
         }
 
         System.out.println("\nAusgabe nach (b):");
-        System.out.println("Summe der Elemente: " + summe);//sdf
+        System.out.println("Summe der Elemente: " + summe);
 
 
         System.out.println("\nAusgabe nach (c):");
